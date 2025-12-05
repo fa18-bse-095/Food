@@ -14,10 +14,13 @@ import { BrowserRouter,Routes,Route, Router } from 'react-router-dom';
 import Home from "./Components/Home";
 import Menu from "./Components/Menu";
 import Al from "./Components/AI";
+<<<<<<< HEAD
 import Pizza from "./Components/Categories/Pizza";
 import Burger from "./Components/Categories/Burger";
 import Rice from "./Components/Categories/Rice";
 
+=======
+>>>>>>> e95dfb96d381e7cb90c3e9ccdadcabe66caab555
 
 
 
@@ -69,9 +72,15 @@ function App(){
           <Route path="/about" element={<About/>}/>
           <Route path="/menu" element={<Menu/>}/>
           <Route path="/ko" element={<Banner/>}/>
+<<<<<<< HEAD
           <Route path="/Pizza" element={<Pizza/>}/>
           <Route path="/Burger" element={<Burger/>}/>
           <Route path="/Rice" element={<Rice/>}/>
+=======
+          <Route path="/Pizza" element={<Banner/>}/>
+          <Route path="/Burger" element={<Banner/>}/>
+          <Route path="/Rice" element={<Banner/>}/>
+>>>>>>> e95dfb96d381e7cb90c3e9ccdadcabe66caab555
           <Route path="/BBQ" element={<Home/>}/>
           <Route path="/account" element={<Al/>}/>
           
